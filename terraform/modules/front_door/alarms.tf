@@ -9,7 +9,7 @@ resource "aws_cloudwatch_metric_alarm" "cloudfront_5xx_error_rate" {
   metric_name               = "5xxErrorRate"
   namespace                 = "AWS/CloudFront"
   ok_actions                = [var.alarm_topic_arn]
-  period                    = 60
+  period                    = 300
   statistic                 = "Average"
   threshold                 = 5
   insufficient_data_actions = []
